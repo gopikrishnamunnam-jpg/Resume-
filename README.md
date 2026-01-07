@@ -9,8 +9,6 @@ Results-driven Program Manager with 7+ years leading technology and business pro
 - Collaboration Tools: JIRA, Confluence, MS Project, Smartsheet, Monday.com, Asana, Trello, Slack, Miro
 - Leadership & Communication: Stakeholder Engagement, Vendor Management, Cross-functional Team Leadership, Change Enablement
 
-## 📄 Resume
-[Download Resume PDF](./Resume.pdf)
 
 ## 💼 Experience Highlights
 - McKinsey & Company: Improved sprint velocity by 40% and 98% milestone delivery on-time.
@@ -18,4 +16,4 @@ Results-driven Program Manager with 7+ years leading technology and business pro
 
 ## 📫 Contact
 - Email: gopikrishnamunnam@gmail.com  
-- LinkedIn: [linkedin.com/in/gopikrishna](https://linkedin.com/in/gopikrishna)
+- LinkedIn: https://www.linkedin.com/in/gopi-krishna3669/
